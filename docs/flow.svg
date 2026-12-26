@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="348" viewBox="0 0 1140 348" role="img" aria-labelledby="title desc">
+  <title id="title">Как собирается утренняя сводка</title>
+  <desc id="desc">Python проверяет данные CSV, считает показатели и при желании запрашивает у AI выбор действий. Полный отчёт остаётся на диске. В Telegram уходят до пяти товаров.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto-start-reverse">
+      <path d="M0 0L6 3 0 6Z" fill="#51726e"/>
+    </marker>
+    <style>
+      text {font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 18px; fill: #43545a}
+      .title {font-size: 23px; font-weight: 700; fill: #132e36}
+      .paper {fill:#fff;stroke:#cddcda;stroke-width:1.5}
+      .symbol {fill:none;stroke:#097564;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+      .line {fill:none;stroke:#51726e;stroke-width:2;marker-end:url(#arrow)}
+      .code {font-family: Menlo, Consolas, monospace; font-size:16px; fill:#157366}
+    </style>
+  </defs>
+  <rect width="1140" height="348" rx="22" fill="#f1f6f5"/>
+  <path class="line" d="M254 108H299"/><path class="line" d="M542 108H587"/><path class="line" d="M829 108H874"/>
+  <rect class="paper" x="24" y="24" width="230" height="168" rx="14"/>
+  <g class="symbol" transform="translate(46 45)">
+    <rect width="29" height="24" rx="3"/><path d="M0 8H29M0 16H29M10 8V24"/>
+  </g>
+  <text class="title" x="46" y="104">Выгрузка CSV</text>
+  <text x="46" y="137">Продажи, реклама</text>
+  <text x="46" y="162">и остатки за 2–3 дня</text>
+  <rect x="305" y="24" width="237" height="168" rx="14" fill="#123f42"/>
+  <g class="symbol" transform="translate(327 45)" style="stroke:#90e6c3">
+    <path d="M2 24V15M12 24V4M22 24V11M21 3L25 7 32 0"/>
+  </g>
+  <text class="title" x="327" y="104" style="fill:white">Расчёт в Python</text>
+  <text x="327" y="137" style="fill:#e1f6f2">Проверка данных,</text>
+  <text x="327" y="162" style="fill:#e1f6f2">сигналы и приоритет</text>
+  <rect class="paper" x="593" y="24" width="236" height="168" rx="14"/>
+  <g class="symbol" transform="translate(616 43)">
+    <path d="M1 1H16L24 9V28H1ZM16 1V10H24M7 15H17M7 21H14"/>
+  </g>
+  <text class="title" x="615" y="104">Полный отчёт</text>
+  <text x="615" y="137">Все сигналы за день</text>
+  <text x="615" y="163" class="code">reports/ДАТА.txt</text>
+  <rect class="paper" x="880" y="24" width="236" height="168" rx="14"/>
+  <g class="symbol" transform="translate(902 43)">
+    <path d="M0 12L30 1 25 27 15 20 10 25 9 16Z M9 16L22 8 13 18 15 20"/>
+  </g>
+  <text class="title" x="902" y="104">Telegram</text>
+  <text x="902" y="137">До пяти товаров</text>
+  <text x="902" y="162">и по одному действию</text>
+  <path class="line" stroke-dasharray="5 4" d="M423 192V228"/><path class="line" stroke-dasharray="5 4" d="M711 235V198"/>
+  <rect x="305" y="235" width="524" height="90" rx="14" fill="#dcf3e9" stroke="#abd7c3"/>
+  <text class="title" x="329" y="272">Выбор действия с AI</text>
+  <text class="code" x="734" y="271">--ai</text>
+  <text x="329" y="301">Заметка смены → выбор → проверка по списку</text>
+  <text x="24" y="271">Без ответа AI</text>
+  <text x="24" y="296">сработают правила</text>
+  <text x="902" y="271">Отправка по команде</text>
+  <text class="code" x="902" y="298">--send</text>
+</svg>
